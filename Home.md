@@ -2,6 +2,7 @@ Welcome to the `Called It` wiki!
 
 "Called It" is a a/A student solo project made by an aspiring software engineer named [Lane Smit](https://github.com/lanesmit88/). This project is a social based application where users can make predictions about anything they like! They can follow other users and show them when they make a new prediction. When a user is right, they can show this post to their friends and rub it in their face!
 
+Technologies and languages expected to be used: JavaScript, React, Redux, HTML, CSS, Sequelize
 ## [Feature List](./feature-list)
   * List of features as Minimum Viable Products (MVPs)
 
