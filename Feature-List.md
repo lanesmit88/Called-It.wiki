@@ -15,7 +15,7 @@
 * User can follow and unfollow other users
 ### 5. Feed
 * The logged-in user will have a feed of predictions based on people they are following
-* 
+* The feed can be ordered by interaction, closest to due date, and when posted
 ## Bonuses
 ### 1. Popular Predictions
   * Users can see a page of the most interacted with predictions
