@@ -16,6 +16,10 @@
 ### 5. Feed
 * The logged-in user will have a feed of predictions based on people they are following
 * The feed can be ordered by interaction, closest to due date, and when posted
+### 6. Comments
+  * User can leave comments on any posts
+  * (Bonus) Commenter can remove any comments they have made
+  * (Bonus) The user who made the post can remove any comments they wish
 ## Bonuses
 ### 1. Popular Predictions
   * Users can see a page of the most interacted with predictions
