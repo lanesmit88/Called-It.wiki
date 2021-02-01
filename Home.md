@@ -16,6 +16,3 @@ Welcome to the `Called It` wiki!
 
 ## [React Components](./react-components)
   * The different React components that will be interreacted with by the user
-
-## [Planned Technologies](./planned-technologies)
-  * External technologies planned on being used in the project
