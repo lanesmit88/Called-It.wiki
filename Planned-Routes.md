@@ -16,4 +16,7 @@
   * A post route to make a follow connection between a user and another
 ## Agree/Disagree(/userId/postId/(agree/disagree), "POST")
   * A post route to either agree with another users prediction or disagree
-## Comment(/userId/
+## Comment(/userId/postId/comment), "POST")
+  * A Post route for a user to leave a comment on another users post
+## Message(/userId/currentUserId/dm, "POST")
+  * A Post route for a user to send a message to another user
