@@ -28,3 +28,5 @@
   * User can see how often he is correct compared to his friends
 ### 3. Direct Messaging
   * User can send and receive messages from other users on the site
+### 4. Search Feature
+  * User can search for other users or posts based on keywords
