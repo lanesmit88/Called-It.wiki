@@ -10,3 +10,7 @@
   * A button that requests to follow/unfollow another user
 ## Agree/Disagree
   * Buttons that make says the users agree or disagrees with the prediction
+## Comments
+  * A section under each post of all the comments left by other users
+## Messages
+  * A display of all the messages a user has with other users
