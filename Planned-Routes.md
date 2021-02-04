@@ -7,7 +7,7 @@
 ## Home Route(/)
   * The Home route for a user
   * This will be the feed for the posts that are made by who the logged-in user is following
-## Profile Page(/userId/profile)
+## Profile Page(/profile/userId)
   * The profile page for each specific user
   * This page will display user information and all of the open and closed posts made by the user
 ## Create New Post(/userId/post, "POST")
